@@ -1,0 +1,40 @@
+name: Generate profile metrics
+
+# Needs a repository secret named METRICS_TOKEN:
+# a classic personal access token with the "read:user" and "repo" scopes.
+
+on:
+  schedule:
+    - cron: "0 3 * * *" # daily
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/metrics.yml"]
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          filename: metrics.svg
+          committer_message: "chore: update metrics"
+          config_timezone: Asia/Kolkata
+          config_display: large
+          base: header, activity, community, repositories
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_languages: yes
+          plugin_languages_ignored: html, css
+          plugin_languages_skipped: Swarajya_ab2_07
+          plugin_languages_details: percentage
+          plugin_habits: yes
+          plugin_habits_from: 200
+          plugin_habits_charts: yes
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
