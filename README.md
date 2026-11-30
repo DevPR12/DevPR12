@@ -97,9 +97,6 @@ Connects donors, patients and responders in real time, so an emergency request r
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=DevPR12&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&hide=issues" alt="GitHub stats" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DevPR12&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&exclude_repo=Swarajya_ab2_07" alt="Top languages" />
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=DevPR12&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</p>
 
 <!-- Generated automatically by .github/workflows/snake.yml -->
 <p align="center">
